@@ -702,7 +702,7 @@
       <span class="legend-item"><span class="dot" style="background:var(--evening)"></span>Evening (E)</span>
       <span class="legend-item"><span class="dot" style="background:var(--night)"></span>Night (N)</span>
       <span class="legend-item"><span class="dot" style="background:var(--off)"></span>Off (O)</span>
-      <span class="legend-item"><span class="dot" style="background:#ec4899"></span>OT Duty</span>
+      <span class="legend-item"><span class="dot" style="background:#ec4899"></span>OT Duty (8–4)</span>
       <span class="legend-item"><span class="dot" style="background:var(--success)"></span>Completed</span>
     </div>
     <div class="grid-container">
@@ -738,13 +738,13 @@
 
   <script>
     // ── ROSTER DATA ──
-    // GNM 2nd Year duty list. Shifts: M=Morning, E=Evening, N=Night, O=Off, T=OT Duty
+    // GNM 2nd Year duty list. Shifts: M=Morning, E=Evening, N=Night, O=Off, T=OT Duty (8 AM - 4 PM)
     // Dates: December 16 - December 31 (16 days)
     const ROSTER = {
       "Salma": ['M', 'E', 'E', 'E', 'M', 'E', 'O', 'N', 'N', 'N', 'O', 'E', 'M', 'M', 'O', 'M'],
-      "Sheetal": ['E', 'M', 'M', 'M', 'M', 'O', 'E', 'E', 'E', 'N', 'N', 'N', 'O', 'E', 'O', 'E'],
+      "Sheetal": ['E', 'M', 'M', 'M', 'M', 'O', 'E', 'E', 'E', 'E', 'M', 'O', 'N', 'N', 'N', 'O'],
       "Srishti": ['M', 'M', 'E', 'M', 'M', 'N', 'N', 'O', 'O', 'O', 'O', 'O', 'E', 'M', 'M', 'N'],
-      "Sumandeep": ['E', 'M', 'M', 'E', 'O', 'M', 'O', 'E', 'M', 'M', 'E', 'E', 'N', 'N', 'N', 'O'],
+      "Sumandeep": ['E', 'M', 'M', 'E', 'O', 'M', 'M', 'E', 'M', 'N', 'N', 'N', 'O', 'M', 'M', 'O'],
       "Tanisha": ['N', 'N', 'N', 'O', 'M', 'M', 'M', 'M', 'O', 'O', 'O', 'O', 'E', 'E', 'E', 'E'],
       "Rozy": ['N', 'N', 'N', 'O', 'M', 'M', 'M', 'M', 'O', 'O', 'O', 'O', 'E', 'E', 'E', 'E'],
       "Samiksha": ['E', 'E', 'E', 'E', 'O', 'M', 'M', 'O', 'E', 'E', 'N', 'N', 'N', 'O', 'M', 'M'],
@@ -934,7 +934,7 @@
 
       document.getElementById('modalTitle').textContent = getDateLabel(idx);
       document.getElementById('modalSub').textContent =
-        `Shift: ${shift === 'M' ? '🌅 Morning' : shift === 'E' ? '🌆 Evening' : shift === 'T' ? '🏥 OT Duty' : '🌙 Night'}`;
+        `Shift: ${shift === 'M' ? '🌅 Morning' : shift === 'E' ? '🌆 Evening' : shift === 'T' ? '🏥 OT Duty (8 AM – 4 PM)' : '🌙 Night'}`;
       document.getElementById('commentInput').value = day.comment || '';
 
       // Find colleagues on the same shift this day
