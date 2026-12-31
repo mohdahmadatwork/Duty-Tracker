@@ -739,26 +739,26 @@
   <script>
     // ── ROSTER DATA ──
     // GNM 2nd Year duty list. Shifts: M=Morning, E=Evening, N=Night, O=Off, T=OT Duty (8 AM - 4 PM)
-    // Dates: December 16 - December 31 (16 days)
+    // Dates: January 1 - January 15, 2027 (15 days)
     const ROSTER = {
-      "Salma": ['M', 'E', 'E', 'E', 'M', 'E', 'O', 'N', 'N', 'N', 'O', 'E', 'M', 'M', 'O', 'M'],
-      "Sheetal": ['E', 'M', 'M', 'M', 'M', 'O', 'E', 'E', 'E', 'E', 'M', 'O', 'N', 'N', 'N', 'O'],
-      "Srishti": ['M', 'M', 'E', 'M', 'M', 'N', 'N', 'O', 'O', 'O', 'O', 'O', 'E', 'M', 'M', 'N'],
-      "Sumandeep": ['E', 'M', 'M', 'E', 'O', 'M', 'M', 'E', 'M', 'N', 'N', 'N', 'O', 'M', 'M', 'O'],
-      "Tanisha": ['N', 'N', 'N', 'O', 'M', 'M', 'M', 'M', 'O', 'O', 'O', 'O', 'E', 'E', 'E', 'E'],
-      "Rozy": ['N', 'N', 'N', 'O', 'M', 'M', 'M', 'M', 'O', 'O', 'O', 'O', 'E', 'E', 'E', 'E'],
-      "Samiksha": ['E', 'E', 'E', 'E', 'O', 'M', 'M', 'O', 'E', 'E', 'N', 'N', 'N', 'O', 'M', 'M'],
-      "Sanjana": ['E', 'E', 'O', 'M', 'E', 'O', 'E', 'M', 'M', 'E', 'M', 'M', 'M', 'N', 'N', 'N'],
-      "Manisha": ['E', 'E', 'E', 'N', 'N', 'N', 'O', 'M', 'O', 'O', 'O', 'O', 'M', 'M', 'M', 'M'],
-      "Navpreet": ['M', 'M', 'M', 'O', 'E', 'E', 'N', 'N', 'N', 'O', 'M', 'M', 'M', 'M', 'E', 'O'],
-      "Payal": ['M', 'M', 'M', 'N', 'N', 'N', 'O', 'E', 'M', 'M', 'E', 'O', 'M', 'O', 'E', 'E'],
-      "Prachi": ['M', 'M', 'E', 'M', 'E', 'N', 'N', 'O', 'O', 'O', 'O', 'O', 'E', 'E', 'M', 'N'],
-      "Priyanshu": ['T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T'],
-      "Radhika": ['T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T']
+      "Umang": ['E', 'O', 'E', 'E', 'E', 'E', 'E', 'M', 'M', 'M', 'M', 'M', 'N', 'N', 'N'],
+      "Khushi": ['M', 'M', 'M', 'M', 'M', 'O', 'E', 'E', 'E', 'N', 'N', 'N', 'O', 'M', 'E'],
+      "Gurvindar": ['N', 'N', 'N', 'O', 'E', 'E', 'M', 'M', 'M', 'M', 'M', 'O', 'E', 'E', 'E'],
+      "Sakina": ['E', 'M', 'M', 'M', 'E', 'O', 'E', 'E', 'E', 'N', 'N', 'N', 'O', 'M', 'M'],
+      "Chetna": ['N', 'N', 'N', 'O', 'M', 'M', 'M', 'O', 'M', 'M', 'M', 'E', 'E', 'E', 'E'],
+      "Salma": ['E', 'E', 'E', 'N', 'N', 'N', 'O', 'M', 'M', 'M', 'O', 'E', 'M', 'M', 'M'],
+      "Sheetal": ['O', 'E', 'E', 'E', 'M', 'E', 'N', 'N', 'N', 'O', 'M', 'M', 'M', 'E', 'M'],
+      "Srishti": ['M', 'M', 'M', 'M', 'M', 'M', 'N', 'N', 'N', 'O', 'E', 'E', 'E', 'O', 'E'],
+      "Tanisha": ['E', 'E', 'E', 'E', 'O', 'E', 'E', 'M', 'M', 'M', 'M', 'M', 'N', 'N', 'N'],
+      "Priyanshu": ['O', 'M', 'M', 'E', 'E', 'M', 'M', 'M', 'E', 'N', 'N', 'N', 'O', 'E', 'E'],
+      "Radhika": ['M', 'O', 'E', 'M', 'M', 'M', 'M', 'M', 'E', 'E', 'E', 'E', 'N', 'N', 'N'],
+      "Rozy": ['M', 'N', 'N', 'N', 'O', 'M', 'M', 'E', 'E', 'E', 'E', 'M', 'M', 'M', 'O'],
+      "Samiksha": ['E', 'E', 'M', 'M', 'M', 'N', 'N', 'N', 'O', 'E', 'E', 'O', 'M', 'M', 'M'],
+      "Sanjana": ['O', 'M', 'M', 'N', 'N', 'N', 'O', 'E', 'E', 'O', 'M', 'E', 'E', 'M', 'M']
     };
 
-    const START_DATE = new Date(2026, 11, 16); // December 16, 2026
-    const DAYS = 16;
+    const START_DATE = new Date(2027, 0, 1); // January 1, 2027
+    const DAYS = 15;
 
     function getDateLabel(idx) {
       const d = new Date(START_DATE);
